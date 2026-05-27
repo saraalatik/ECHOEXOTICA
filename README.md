@@ -1,3 +1,4 @@
+
 ECHOEXOTICA
 
 A modern React photography and digital art gallery website featuring immersive animations, cinematic UI design, interactive galleries, and dynamic order customization.
@@ -230,4 +231,3 @@ This project is for educational and portfolio purposes.
 
 💫 Final Note
 
-ECHOEXOTICA is designed to create an emotional digital experience through immersive visuals, cinematic layouts, and interactive storytelling using modern frontend technologies.
